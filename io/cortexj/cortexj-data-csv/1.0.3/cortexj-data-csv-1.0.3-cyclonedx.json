@@ -1,0 +1,179 @@
+{
+  "bomFormat" : "CycloneDX",
+  "specVersion" : "1.5",
+  "serialNumber" : "urn:uuid:3954b753-a4dc-30e1-9518-fc2be43cd142",
+  "version" : 1,
+  "metadata" : {
+    "timestamp" : "2026-12-08T17:51:56Z",
+    "lifecycles" : [
+      {
+        "phase" : "build"
+      }
+    ],
+    "tools" : {
+      "components" : [
+        {
+          "type" : "library",
+          "author" : "OWASP Foundation",
+          "group" : "org.cyclonedx",
+          "name" : "cyclonedx-maven-plugin",
+          "version" : "2.9.1",
+          "description" : "CycloneDX Maven plugin",
+          "hashes" : [
+            {
+              "alg" : "MD5",
+              "content" : "9c7a565cf28cce58557d0c621c5ea4b1"
+            },
+            {
+              "alg" : "SHA-1",
+              "content" : "be882d5a22050bfa9d19090b1420c188617d0e1c"
+            },
+            {
+              "alg" : "SHA-256",
+              "content" : "698e0f37184a5b28c245c4065fd036dfce253b52f82fbb7113d81d36326cc249"
+            },
+            {
+              "alg" : "SHA-512",
+              "content" : "c0f0b11026858166f872a2eb54719492e5cecaa0bc9cd6b30b3ecb4a174eed220f4a1b5829d18d6734128e778d3cb3db7ffed177c92866133129cb29081814a0"
+            },
+            {
+              "alg" : "SHA-384",
+              "content" : "d80964707dfe5caca8c70521d5066f57589304c0a657e6fbc7c0614ea0fc7b3b3dbe7778361eee0f54ba111e9cb0ffcb"
+            },
+            {
+              "alg" : "SHA3-384",
+              "content" : "80bc3a275d9514bc457461ff52a72add8c7ecbbc01d8912efce57139016c544ee776981851be0a58fa977ab4221f703f"
+            },
+            {
+              "alg" : "SHA3-256",
+              "content" : "142317d6f245390f4fd2d0c100b16281b8dfc5c0c2cff86943bdcc97039cb699"
+            },
+            {
+              "alg" : "SHA3-512",
+              "content" : "af0fb9137c90b65d1a07f72e4d51ae509956cdb8800f35c961b037cdda1fe4a14ce3b496cef71ba85f1621affcfe29cd42704ae4191ff0b090a9602087c8997b"
+            }
+          ]
+        }
+      ]
+    },
+    "component" : {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-data-csv@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-data-csv",
+      "version" : "1.0.3",
+      "description" : "CSV file adapter over the Data API (ADR-019). Java 17, no third-party IO.",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-data-csv@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-csv"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-csv"
+        }
+      ]
+    },
+    "properties" : [
+      {
+        "name" : "maven.goal",
+        "value" : "makeBom"
+      },
+      {
+        "name" : "maven.scopes",
+        "value" : "compile,provided,runtime,system"
+      }
+    ]
+  },
+  "components" : [
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-data-api@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-data-api",
+      "version" : "1.0.3",
+      "description" : "Thin tabular contracts: Schema/Column/Frame/Dataset/Split/Fingerprint (ADR-019). Java 17, no IO dependencies.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "c8407d87243de25b595b9039f0fa179e"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "11db91d60a440ec4304c7dca32ea52fb12db5652"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "a6845d74485cd44e0b0517caa254ac358e306abfbcd5c34997b22cb514fcb69d"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "8eb01d2cb187f9cd5df75327c7fa93b4c492eee6b1427e55ee7fe265fb96def9cd6123994eee07ec89dd4f41ba426bd5b491d4f29149d9ef72b81b7c865e5efd"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "9828479d9a6189ffd523bf14158d6b0b60f23a50b7b5fe05fa647276775f52403e46ddb0df5e0447310a378102ed7480"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "77c15b3896401f784bc83c35906fdebe05b1f0aec57f51ea2f73b4caef0cdcd7b81b6b78386a9a3d4e2269468c0641e7"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "7550a27d464e335a10157d8c2df5de69e245e7c690b131ef16133463798a9192"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "8ce98deac0d3271f89d0be6adecb8c2052e83fe923a9fff5bc97e813da99362e118a5ef113b052bbdf1c63ba29d32fa87382fa9a79f39e6ad8a9c05a044d30ec"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-data-api@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-api"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-api"
+        }
+      ]
+    }
+  ],
+  "dependencies" : [
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-data-csv@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-data-api@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-data-api@1.0.3?type=jar",
+      "dependsOn" : [ ]
+    }
+  ]
+}

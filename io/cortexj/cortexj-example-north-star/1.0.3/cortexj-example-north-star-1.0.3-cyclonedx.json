@@ -1,0 +1,1107 @@
+{
+  "bomFormat" : "CycloneDX",
+  "specVersion" : "1.5",
+  "serialNumber" : "urn:uuid:fa7642a6-5c8e-3efb-a9f7-3cdcbbced63e",
+  "version" : 1,
+  "metadata" : {
+    "timestamp" : "2026-12-08T17:52:08Z",
+    "lifecycles" : [
+      {
+        "phase" : "build"
+      }
+    ],
+    "tools" : {
+      "components" : [
+        {
+          "type" : "library",
+          "author" : "OWASP Foundation",
+          "group" : "org.cyclonedx",
+          "name" : "cyclonedx-maven-plugin",
+          "version" : "2.9.1",
+          "description" : "CycloneDX Maven plugin",
+          "hashes" : [
+            {
+              "alg" : "MD5",
+              "content" : "9c7a565cf28cce58557d0c621c5ea4b1"
+            },
+            {
+              "alg" : "SHA-1",
+              "content" : "be882d5a22050bfa9d19090b1420c188617d0e1c"
+            },
+            {
+              "alg" : "SHA-256",
+              "content" : "698e0f37184a5b28c245c4065fd036dfce253b52f82fbb7113d81d36326cc249"
+            },
+            {
+              "alg" : "SHA-512",
+              "content" : "c0f0b11026858166f872a2eb54719492e5cecaa0bc9cd6b30b3ecb4a174eed220f4a1b5829d18d6734128e778d3cb3db7ffed177c92866133129cb29081814a0"
+            },
+            {
+              "alg" : "SHA-384",
+              "content" : "d80964707dfe5caca8c70521d5066f57589304c0a657e6fbc7c0614ea0fc7b3b3dbe7778361eee0f54ba111e9cb0ffcb"
+            },
+            {
+              "alg" : "SHA3-384",
+              "content" : "80bc3a275d9514bc457461ff52a72add8c7ecbbc01d8912efce57139016c544ee776981851be0a58fa977ab4221f703f"
+            },
+            {
+              "alg" : "SHA3-256",
+              "content" : "142317d6f245390f4fd2d0c100b16281b8dfc5c0c2cff86943bdcc97039cb699"
+            },
+            {
+              "alg" : "SHA3-512",
+              "content" : "af0fb9137c90b65d1a07f72e4d51ae509956cdb8800f35c961b037cdda1fe4a14ce3b496cef71ba85f1621affcfe29cd42704ae4191ff0b090a9602087c8997b"
+            }
+          ]
+        }
+      ]
+    },
+    "component" : {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-example-north-star@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-example-north-star",
+      "version" : "1.0.3",
+      "description" : "End-to-end reference flow: dataset, experiment, LoRA adapter, provenance, lockfile (ADR-028). Java 17, CPU-only.",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-example-north-star@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/examples/cortexj-example-north-star"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/examples/cortexj-example-north-star"
+        }
+      ]
+    },
+    "properties" : [
+      {
+        "name" : "maven.goal",
+        "value" : "makeBom"
+      },
+      {
+        "name" : "maven.scopes",
+        "value" : "compile,provided,runtime,system"
+      }
+    ]
+  },
+  "components" : [
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-data-csv@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-data-csv",
+      "version" : "1.0.3",
+      "description" : "CSV file adapter over the Data API (ADR-019). Java 17, no third-party IO.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "392dca622a75ed7445d28cde20ec0a1d"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "0f457584d2a80db69bbfe836d8bc4b93431a55be"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "a086f533ccc41332a9d9f91b8e2bc35ee03fcb2915aa56cf27a15607e1d6a0ba"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "18dd2705832e1737cd0ea26341183f46021d5010a9064337de2448230997d19a0980e5851ed968c6977f7eebf25cf433220169376121af1656ed9ef0ff9a8a72"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "95940c980a06e91d64d780f2d8a6f5c0aea4f260890a6f038cca0e0bf8c2e3c46dc3a90175d0afca5cfdd4c6de4512c3"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "bc353e91b5dcf5603e54d9a167a3a5b8184c432ecf74d1166704d406ee364fff6104a01d2102a83b65659b44f714f9ab"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "91fd61c6ec47d45b963afb66e765c06775135ffabc70a3242daaa99bb2190235"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "bf093d0713dd2b7b2c1a15a12c22e0fd16717f69b9036f6f61205edee4e3dfea2421d679a922d5ff49c3fa2daf2c0c2132968e7ecfca2fdeebc9c01c19f3ab65"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-data-csv@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-csv"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-csv"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-data-api@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-data-api",
+      "version" : "1.0.3",
+      "description" : "Thin tabular contracts: Schema/Column/Frame/Dataset/Split/Fingerprint (ADR-019). Java 17, no IO dependencies.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "c8407d87243de25b595b9039f0fa179e"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "11db91d60a440ec4304c7dca32ea52fb12db5652"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "a6845d74485cd44e0b0517caa254ac358e306abfbcd5c34997b22cb514fcb69d"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "8eb01d2cb187f9cd5df75327c7fa93b4c492eee6b1427e55ee7fe265fb96def9cd6123994eee07ec89dd4f41ba426bd5b491d4f29149d9ef72b81b7c865e5efd"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "9828479d9a6189ffd523bf14158d6b0b60f23a50b7b5fe05fa647276775f52403e46ddb0df5e0447310a378102ed7480"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "77c15b3896401f784bc83c35906fdebe05b1f0aec57f51ea2f73b4caef0cdcd7b81b6b78386a9a3d4e2269468c0641e7"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "7550a27d464e335a10157d8c2df5de69e245e7c690b131ef16133463798a9192"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "8ce98deac0d3271f89d0be6adecb8c2052e83fe923a9fff5bc97e813da99362e118a5ef113b052bbdf1c63ba29d32fa87382fa9a79f39e6ad8a9c05a044d30ec"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-data-api@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-api"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-api"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-experiments-local@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-experiments-local",
+      "version" : "1.0.3",
+      "description" : "Local filesystem experiment store (ADR-020). Copies artifacts, never moves.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "f68e78d19fa6b028abd1c7555b5f73de"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "2c6501f6f9e4539c6adf0de2614c14ca1c3dc4b1"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "4342f587527c049147ab645c35b7527f878d5c7c991138a943eee9efb696cf06"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "4989a1912541d52773637907826cfa4c38a637be0c53399d406057ad378bed4b4fbf05cce5954361f3f55921dc4c5b4edc1a0bc464b8c7ef52e98da525e18631"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "f5b2f737b8d5863eea12eef21b391d60ec1919c4300c1b4c1001fdbbc982a94342b786fc35c9e204845c6e450dfd7ae7"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "d719eb4f7b2bce0a9d30122896c6dac912d37f15d946aaa23d7b333e6443bd25e3dc4422ee8125037330bf8e62ee4802"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "7908725257809687e2d0f7eb7cf1f72e73657b0582bb3e754275fb99d8a32283"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "832dad5afb73c83cdc86671aa1746c02e5c07d0157aaf161c4d8381fb7903f7ff35a95dc8083f9fb744587f66d6b1e8b2b63240665a2f11f8df0497d4c52e2a2"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-experiments-local@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/experiments/cortexj-experiments-local"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/experiments/cortexj-experiments-local"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-experiments-api@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-experiments-api",
+      "version" : "1.0.3",
+      "description" : "Experiment lifecycle contracts with embedded provenance (ADR-020). Java 17, Properties-based, no Jackson.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "82bb35b990baed1eebf83f6b1a1584b0"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "68d2763e013d3ba6237b530e74ef724b4f9550f3"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "b6767cbd7bc44a8617af014d6e913645ad19bff829043363b2c71f534f029bc1"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "102ee34d5ec04444ead70da85fd1317ce7965ef1f819b622bdbebdef8acd4055f8797aea846588cfb5324450bfac3256a695ab22faf9f916014c9b0b3e4d70c9"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "796d805680862c5f13c7f60b64c0ed45b84d41a97444aa2fafbe9f8a4c83ee7d969ecb09c4b273048d650132b5958776"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "9ee7578da2a2b33646001fd0c35afdc6dba37a731aa642b6f2471bc7692df6f9c77386becdad3b1fd1cd082efbcd0f11"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "8bb0bd5b03954449caebc93dfcd56aed1f7a1c4ce5d69897016b3026fbf518f3"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "d3dc60aa56fe3009ef37c415d95771b20e2ffb6121d0a537c19044f45a5f9c35bd3b51e2483e5e22e6324d54c2d88e5e30e41ed90fb18cd402aede8220536471"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-experiments-api@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/experiments/cortexj-experiments-api"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/experiments/cortexj-experiments-api"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-provenance@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-provenance",
+      "version" : "1.0.3",
+      "description" : "Shared versioned provenance manifest (ADR-020). Java 8, Jackson-free.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "8a1250874f7c4d9bccccf97cc39a8e13"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "8efdb763ecfb17bb030ab87bd4fb27759fccb1d0"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "214ddf756d405b94eeb8e3bb4872ae6473de266a28b468936db87c6975e2b884"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "bf02ac7a9aaaafd88d39ed6c4ea77eb4bd902ef57ccf9dc954e320a4d2b4a9c10c4fed5853d13765a7ec030f38e0e35cf1dcb4f1d3a68935d567d32809cb4e81"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "9650726b5485a35a48377c70eaa29e3391aa8ffb8629c1771877af6eac683996b5ee2c219f7657519d0b7fdbf549f2ed"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "eca211178e7d3738eed2c01e5f8339cfb8dc25dea3e2cf93ad93fa02cb4888dccc62353eb3815843b5a540ff726032dc"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "fb053d89fc344c71e30398f58130707c5de5254c03c7ba386e64255a48362f3d"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "cb6f9d52c5af08f0fc33fd918d27c5c498d5e64617c4c28e8b2c4cf6fb603eea77f4b255d3698bfe73f2372db51c00728e25c80b51e13505f1bb85956a196fff"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-provenance@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-provenance"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-provenance"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-model-metadata@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-model-metadata",
+      "version" : "1.0.3",
+      "description" : "Shared lightweight model identity contracts (ADR-020). Java 8, zero runtime dependencies.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "fdd875e9bc599ce375903f719ea43d4b"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "c95a73e3ef848893ff8c43bbd6a324a6714fddf3"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "9d3c38ea39ed69e9fc8c92908c114a4c0546f09f744e038dfb67004c9040e6ac"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "cc8b75eeeca9396bf79e501b321564daf904f1fa9f593467b07ff7e2f25d8f9822971bf25cd429facf8c84043d0efa79baac695e9937c010a237591c50606162"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "1d719fc86d5bc960f9147e2d52d374bed8caf437d71551fddbd8b6fed7fde8bf75d72df7dbd0a75684ec86f72f49a873"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "a6afff0afaf663078b254605b097682d76fb229e20e04c7511535d73d6073ea0fd7f12778e296f6bcaccd65fd07346bb"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "f31e2db4a31649ed6c7430bff384c2fc3fc2247c4bd315b0c7f15fb3d0a58c79"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "964c6f783e33942fda25e83d9192f85ac9a1066acea2d01c1eada6efe5e66e83e71890e2c6cb745c1060dd29e8d12341da6ce06ea72b85c166164883aefc5221"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-model-metadata@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-model-metadata"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-model-metadata"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-train-peft@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-train-peft",
+      "version" : "1.0.3",
+      "description" : "LoRA adapter artifacts: config, low-rank matrices, merge math and safetensors container (ADR-022). Java 17, pure Java.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "f9c3768a6c6039bdaf1c1c0ad7a2c5cd"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "d642ed158241b80d005621af0a524f8be8572a33"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "17717939dc0c9d5fe6b4e4a4124d4a0481d4965cf10744167cb80882a191a24d"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "198b9b5e4a98a67459ed4f885cf08e202045747b120255f60799c45739844f3a6c6213d43ade5cf519a48c69a51c88f030d4b75b5d990e87c85d14e7da5d3b7f"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "104eae5c343b53e237522b4f4e4bc97f1a5a4a42e7881a3a4ae2a707179c08ca4693c75003dd3ecda561c26a33bb0014"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "a0317d83793a16e5f75b78bd57c9efebb8388e936374bd85b6e3c31b33617daacae35063da259eed386bcddbcc69ce83"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "9e439718ccabdb29752c0ef65ad37fcf564b8d42a2b4f0de0e8e7dbd4188d835"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "bab3a21b02683b24dbaf1e051a292e658e1f8cf8ffb9eed013866f524947f6a0f18c74160b4e8faf907a1e36ddd42c6528875b57c67a9efb775d492269a98fe2"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-train-peft@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/train/cortexj-train-peft"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/train/cortexj-train-peft"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-train-api@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-train-api",
+      "version" : "1.0.3",
+      "description" : "Backend-neutral training contracts: TrainingJob/Trainer/Optimizer/Loss/Checkpoint plus backend SPI (ADR-021). Java 17.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "30b5dab1860fa0290fb8556108fb84d8"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "cc09d4b568939545ff9de0e255cb1b485b7c199d"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "0fadbdfd511f7b10499ac5d6463282803c5ae6b790801caf6166536ef5f3e933"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "ca1c47c97d6dfa6c4df53151dc514137e07203625416fc33df2eb208b99a7a0012f952c343d15ba4f117d3af844baf147d3d42b12c84a30393dd56b0a84bf50d"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "1b9e20f41970da73e210ed0df083280abac7522ec77b4c52028907b28ccf46451af296a7871abbe99f3f27f26728faab"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "f0a66c0a86cea05dc003da03106a1b8b44f680ae9ce15a3d96562effd69172f40182d9d7c4c261af4116d1fa4f74a5f6"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "9195cbb864a2e3ac5a16244fd707c6d941d48d685c5ca4ff35e8f609deb1e9d1"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "0af84419eb60caa211e8fbe646b375828e3b7bdcf9f121934ec52b1bc2348f5cc92d5422f320dd28a325c7fddb28d4ddfcef6920e494539b79ae6f288de65ab5"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-train-api@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/train/cortexj-train-api"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/train/cortexj-train-api"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-planner@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-planner",
+      "version" : "1.0.3",
+      "description" : "CortexJ - AI runtime orchestration and model portability platform for the JVM",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "66963a3d9cd6bb38a6c1d17f667792fb"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "c2251d7f5087f3137616e4a2ba0ab374fedabeaa"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "d90fdfe4386d84f8280f8be5a5742d386790b4bf7ea8ce7dd21b0170961845f0"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "bcd00c2a55fdc6bebdf7f1052484baa27936bfb87d9315d7a74bce2db775ef591627afeca393b16278d41de4a1c6f4576eebcca4a88b449a3840eb3af5aeea8c"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "aa605a550ba2d274904039dc47e4683a42e556845f72a8c8e0baf21ba44712dbffca113716c4af9aa9182b4cbe15dccc"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "1c9f201a6fe299c0ddf6a94c2dfb709065858d36bbafac68eb72328801c75ec57abb548ae9ff226baad4d173646038dd"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "f21348437da9bbee3734fd16e8a02254299446bd14a81d7ba9aa358ef1ba3089"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "5772d4856c787b7cdb7d29b63aba0663d43425554a1df507c669b63ef14a744143ad98fa56c322a19a42de1353a1b3d88435145f7cd347bab1109fa9387d0d48"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-planner@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-planner"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-planner"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-api@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-api",
+      "version" : "1.0.3",
+      "description" : "Shared public API, Java 8 baseline. No framework or runtime engine dependencies (AP-001, AP-002).",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "bf61d4f781bae77a77f09b2af139dec8"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "1cc0a6075bf767f9dccadb18ce4930ac0df57bab"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "c7b3dcd37f44ba61786ce724d83880b4ab3130ae0c6ee5dfc0479ae5b92c0e51"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "9076a68f263497293dd5a0fb3c049435ff0f04a5bb741e2568b08408eaaf466e8190a3ff39a20a1fcba4f0533ce05584fe723a7d85c090a035d4682fa5aa9c56"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "b5b6b7353e44a2934fc07f45810dbb4a156842c35e84e149a8ef0867b49d7d85fc958e9c7d5b64559cb7f3c4ca313c14"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "517cfd841ee483ada8479f831857c3c8fcc2e20303edec11c7e0c8d26bab38e4322ce418c909fb00b01c63186e6d0f2c"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "e3f1d5347e4f12f344203c0ae023bbc77a8860cd428c1f7026e2eedbfb07ee0a"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "55b29186790b09468030e599e45f83c37a4f57a35ead5bee50dacac8a68ede54a3a21a4746cf1cb25c85a6b4e900c9c68acc073206780bf17411e3e6d96c3f7b"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-api@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-api"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-api"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-spi@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-spi",
+      "version" : "1.0.3",
+      "description" : "CortexJ - AI runtime orchestration and model portability platform for the JVM",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "b2adb828a258a4a20d6e436e12165fdd"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "0c779f21fc9f28568e426bf448c4bca78e468abc"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "fd036b6503653d5379964840e975a710823fc54850530708efb135f4dcc1149c"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "aa27f14214d64491578fb5c62dd35120bf4f33e7dd4532be4323641596f3dc046497e32608f29c112d941849d8eb294ab652ee2624760f88defd8bd00dfc0c7a"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "eb637e2f480bd7afca532a90f09cb29ce88d74267d2c4fea756ee5144cf6f97779195fece9197ed9e698602e718b81cb"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "1f81e2e9c265370c553678cb0c95e6b0758b112fb93d9e62f81e531aeb5f129e52c42714a59637c0266c08ed3e8e8299"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "6e3417dc51f083229404a531e8e2e822c5a29d57a266c183eecfe62da8b7bee4"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "85e07807a80713d93aba0acef333d69adbc3f6d60b09f05c236cdd496f135411fa6bbe3364ea70117ecb965a11f7f704694573fcf4c2387f2889696fc1563075"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-spi@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-spi"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-spi"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-model@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-model",
+      "version" : "1.0.3",
+      "description" : "CortexJ - AI runtime orchestration and model portability platform for the JVM",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "5fb9a00554d97571571a49eb6adec9af"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "ddbef130e670012c11a51bdc524e526bd6176251"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "28d897df6a74a471185162973f8d5fdc9e51dba21c514aa3274b7e77349bf859"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "c7d9a99d0c261c4db5df928101ce7dfe5e19a48d3a638541011236069f7d8117873cd1be4bd7a68f11d7b959363f4ffe477dcfbed640a89610184d615e17580b"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "e2618bf3d9136559b767e44af3e9b090332b80855f67d4aedbbdd7375d8749ec1aaf4a861d817db015be10cc9d7ee4ea"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "0a5b9c6c6edf68a231fa70fb93446faef0d909943197aa2a2b8176780267526870b8f14926dda055e32bd0cb899ed11d"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "8e6d3342aa32a2b8806f38cb39de10aee33236d087da11cf9cf011697614cc24"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "69ca8ae51d00dd3131b113d9e4fe458c8135419850e8139b732b2b09e3a2adc0689658c01026a88df138ea6e35e533a70b0661a93e8ba8c9f24091dc29fab9b9"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-model@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-model"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-model"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-hardware@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-hardware",
+      "version" : "1.0.3",
+      "description" : "CortexJ - AI runtime orchestration and model portability platform for the JVM",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "85bb037373d950b9edb6aaa82cab1e71"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "af54eac670780ae155302ffc79c8ca6db29b52a6"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "803872ba3fa9679ac617681f40ae939ba0aa515f9295c9d98e279d1d46d1f29a"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "414f7f29f542fc419d5fe46b51f7fe8c6ebad3797c77f7564131e6008d0c23a41dc33367c6bbe70758e6f453f8cd524568c7f35a643ec7ad8fba45b23a8ceddd"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "93278e0a6ac873ccb7931dbec51fa33fab90254e59532f7fd8cec8afb6d4b5e7e6244f233948b089eebdf836a08b0059"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "c971f4bc76c44b2fdb2f892e134beb95e77c3997196998292250a4b64481e0504b693f860d45f2879412d9f774a81b06"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "0430eeb669b3b7c89cabcfce6109f105a2f2be4a0732734e1961bd878122d672"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "4dc405d75a20af841f6ece2ef60050664e3fee8014f8633be9c223b1468523a41f596919d4c589d544dedbe25153c89168fa0b75185700327427de74f1fdbbc2"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-hardware@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-hardware"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-hardware"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-cache@1.0.3?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-cache",
+      "version" : "1.0.3",
+      "description" : "CortexJ - AI runtime orchestration and model portability platform for the JVM",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "6bfc28d4a6e1fa977f3b9d7d06f29492"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "84ccebb0abce68e2e073edea3bc999ad13d62392"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "96c2282ea1a5a27363f95a5a7cbf9c413240632deb454484b32026d488aba2ca"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "6570f9c5f62044c80afac5760146b32dc6d2bf37b2d548955920c0219d892becc9b304ec7a366082605aaab57f033da6a19ebc8abedddedec813cbcbd1057858"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "aa3ddf961be01a8d85d5a74d90b2b39677679cc5e885e339065a19b2cd4ccd91f39b3c70161eacfbae109d89283fc3e5"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "91140f6bc5a2319e786cc1b53705216e6fd1955a3e994e50a408fad4f826aa9cfa5303423da950ea293d07095eb7a5ae"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "8a31ece98d8d106509e4b89fed4ea8ace0dbcb454261ed6693ccfeb656e551a0"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "daa6571783bd520a4851e5d5bf189cc342e84126c2a78d0d86deb83f0ed15576e9576e790271eb9fd6b1b3ebae7c63a7bdd85f3587ad6e8e6e274466d1142c16"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-cache@1.0.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-cache"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///tmp/cortexj-maven-1.0.3"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-cache"
+        }
+      ]
+    }
+  ],
+  "dependencies" : [
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-example-north-star@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-data-csv@1.0.3?type=jar",
+        "pkg:maven/io.cortexj/cortexj-experiments-local@1.0.3?type=jar",
+        "pkg:maven/io.cortexj/cortexj-train-peft@1.0.3?type=jar",
+        "pkg:maven/io.cortexj/cortexj-planner@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-data-csv@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-data-api@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-data-api@1.0.3?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-experiments-local@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-experiments-api@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-experiments-api@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-provenance@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-provenance@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-model-metadata@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-model-metadata@1.0.3?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-train-peft@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-train-api@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-train-api@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-api@1.0.3?type=jar",
+        "pkg:maven/io.cortexj/cortexj-provenance@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-api@1.0.3?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-planner@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-api@1.0.3?type=jar",
+        "pkg:maven/io.cortexj/cortexj-spi@1.0.3?type=jar",
+        "pkg:maven/io.cortexj/cortexj-model@1.0.3?type=jar",
+        "pkg:maven/io.cortexj/cortexj-hardware@1.0.3?type=jar",
+        "pkg:maven/io.cortexj/cortexj-cache@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-spi@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-api@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-model@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-api@1.0.3?type=jar",
+        "pkg:maven/io.cortexj/cortexj-spi@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-hardware@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-api@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-cache@1.0.3?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-api@1.0.3?type=jar"
+      ]
+    }
+  ]
+}

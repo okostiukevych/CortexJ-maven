@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>io.cortexj</groupId>
+    <artifactId>cortexj-parent</artifactId>
+    <version>1.0.3</version>
+    <relativePath>../../pom.xml</relativePath>
+  </parent>
+  <artifactId>cortexj-data-parquet</artifactId>
+  <name>CortexJ Data Parquet</name>
+  <description>Parquet file adapter over the Data API (ADR-019). The Parquet library never leaks into data-api signatures.</description>
+  <properties>
+    <cortexj.shared.release>17</cortexj.shared.release>
+    <parquet.version>1.18.1</parquet.version>
+  </properties>
+  <dependencies>
+    <dependency>
+      <groupId>io.cortexj</groupId>
+      <artifactId>cortexj-data-api</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>org.apache.parquet</groupId>
+      <artifactId>parquet-hadoop</artifactId>
+      <version>${parquet.version}</version>
+    </dependency>
+    <!-- parquet-hadoop declares Hadoop provided: local-filesystem reads
+         need it on the classpath, isolated in this adapter (ADR-019).
+         3.4.3 (not parquet's 3.3.0 default): 3.3.0/3.4.1 call the removed
+         Subject.getSubject API and die on JDK 24+; fixed upstream since -->
+    <dependency>
+      <groupId>org.apache.hadoop</groupId>
+      <artifactId>hadoop-client</artifactId>
+      <version>3.5.0</version>
+      <!-- Supply chain (post-1.0.2 weekly CVE lane): this module reads/writes
+           Parquet files. The hadoop fat client drags in its embedded HTTP
+           server machinery (jetty-* incl. the security layer) and the YARN
+           websocket client; the data path never loads them (zero source
+           imports). Their remaining CVEs (CVE-2026-2332/5795/10050) are fixed
+           only on the unpublished 9.4.60-63 line, and any 9.4.x artifact still
+           matches the affected ranges - even 9.4.58 (final public release).
+           The whole jetty family is therefore excluded; the parent jetty-bom
+           pins any future occurrence to 9.4.58.v20250814 (CVE-2025-5115). -->
+      <exclusions>
+        <exclusion>
+          <groupId>org.eclipse.jetty</groupId>
+          <artifactId>*</artifactId>
+        </exclusion>
+        <exclusion>
+          <groupId>org.eclipse.jetty.websocket</groupId>
+          <artifactId>*</artifactId>
+        </exclusion>
+      </exclusions>
+    </dependency>
+    <!-- CVE-2026-45205: hadoop-client 3.4.3 pulls commons-configuration2 2.10.1;
+         2.15.1 fixes the YAML cycle recursion DoS while staying API-compatible. -->
+    <dependency>
+      <groupId>org.apache.commons</groupId>
+      <artifactId>commons-configuration2</artifactId>
+      <version>2.15.1</version>
+      <scope>runtime</scope>
+    </dependency>
+  </dependencies>
+</project>
