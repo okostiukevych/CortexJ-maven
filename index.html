@@ -56,12 +56,20 @@
 &lt;/dependency&gt;</code></pre>
   </div>
 
-  <h2>Release candidate</h2>
+  <h2>Tensor and Autograd 1.0.4</h2>
+  <p>Use <code>io.cortexj:cortexj-autograd:1.0.4</code> for the stable CPU path on JDK 21+.
+     Vector requires <code>--add-modules jdk.incubator.vector</code>.
+     The <a href="io/cortexj/cortexj-bom/1.0.4-RC2/cortexj-bom-1.0.4-RC2.pom">1.0.4-RC2 BOM</a>
+     manages the six Tensor artifacts at 1.0.4 and keeps other tracks at 1.0.4-RC1.
+     LibTorch and HAT remain experimental.
+     <a href="https://github.com/okostiukevych/CortexJ/releases/tag/tensor-1.0.4">Release notes</a></p>
+
+  <h2>Coordinated release candidate</h2>
   <p>To try <a href="https://github.com/okostiukevych/CortexJ/releases/tag/1.0.4-RC1">1.0.4-RC1</a>,
      use <code>1.0.4-RC1</code> as the BOM version above. The candidate includes
      97 Maven coordinates. Parquet evaluation uses the optional
      <code>cortexj-cli-parquet</code> add-on.</p>
-  <h2>Stable release</h2>
+  <h2>Stable Runtime release</h2>
   <p>Version <code>1.0.3</code>: 78 modules (starters for Java 8, 11, 17, 21, 25;
      core, repositories, runtimes, Spring Boot starter, CLI and more), each with
      binary, <code>-sources</code> and <code>-javadoc</code> jars plus
