@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>io.cortexj</groupId>
+    <artifactId>cortexj-parent</artifactId>
+    <version>1.0.4-RC1</version>
+    <relativePath>../../pom.xml</relativePath>
+  </parent>
+  <artifactId>cortexj-notebook</artifactId>
+  <version>1.0.4-RC1</version>
+  <name>CortexJ Notebook</name>
+  <description>Jupyter kernel adapter over ZeroMQ (ADR-018): the wire protocol with the lab session behind execute_request. Java 17.</description>
+  <properties>
+    <cortexj.compat.baseline>${cortexj.lab.baseline}</cortexj.compat.baseline>
+    <cortexj.compat.module.skip>${cortexj.compat.lab.skip}</cortexj.compat.module.skip>
+    <cortexj.shared.release>17</cortexj.shared.release>
+  </properties>
+  <dependencies>
+    <dependency>
+      <groupId>io.cortexj</groupId>
+      <artifactId>cortexj-lab-api</artifactId>
+      <version>${cortexj.lab.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>org.zeromq</groupId>
+      <artifactId>jeromq</artifactId>
+      <version>0.6.0</version>
+    </dependency>
+    <dependency>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+    </dependency>
+  </dependencies>
+</project>

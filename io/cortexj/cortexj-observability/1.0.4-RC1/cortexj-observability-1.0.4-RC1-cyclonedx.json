@@ -1,0 +1,367 @@
+{
+  "bomFormat" : "CycloneDX",
+  "specVersion" : "1.5",
+  "serialNumber" : "urn:uuid:2970b1d8-5ded-3548-a442-f4faa4810f35",
+  "version" : 1,
+  "metadata" : {
+    "timestamp" : "2026-12-27T03:53:55Z",
+    "lifecycles" : [
+      {
+        "phase" : "build"
+      }
+    ],
+    "tools" : {
+      "components" : [
+        {
+          "type" : "library",
+          "author" : "OWASP Foundation",
+          "group" : "org.cyclonedx",
+          "name" : "cyclonedx-maven-plugin",
+          "version" : "2.9.1",
+          "description" : "CycloneDX Maven plugin",
+          "hashes" : [
+            {
+              "alg" : "MD5",
+              "content" : "9c7a565cf28cce58557d0c621c5ea4b1"
+            },
+            {
+              "alg" : "SHA-1",
+              "content" : "be882d5a22050bfa9d19090b1420c188617d0e1c"
+            },
+            {
+              "alg" : "SHA-256",
+              "content" : "698e0f37184a5b28c245c4065fd036dfce253b52f82fbb7113d81d36326cc249"
+            },
+            {
+              "alg" : "SHA-512",
+              "content" : "c0f0b11026858166f872a2eb54719492e5cecaa0bc9cd6b30b3ecb4a174eed220f4a1b5829d18d6734128e778d3cb3db7ffed177c92866133129cb29081814a0"
+            },
+            {
+              "alg" : "SHA-384",
+              "content" : "d80964707dfe5caca8c70521d5066f57589304c0a657e6fbc7c0614ea0fc7b3b3dbe7778361eee0f54ba111e9cb0ffcb"
+            },
+            {
+              "alg" : "SHA3-384",
+              "content" : "80bc3a275d9514bc457461ff52a72add8c7ecbbc01d8912efce57139016c544ee776981851be0a58fa977ab4221f703f"
+            },
+            {
+              "alg" : "SHA3-256",
+              "content" : "142317d6f245390f4fd2d0c100b16281b8dfc5c0c2cff86943bdcc97039cb699"
+            },
+            {
+              "alg" : "SHA3-512",
+              "content" : "af0fb9137c90b65d1a07f72e4d51ae509956cdb8800f35c961b037cdda1fe4a14ce3b496cef71ba85f1621affcfe29cd42704ae4191ff0b090a9602087c8997b"
+            }
+          ]
+        }
+      ]
+    },
+    "component" : {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-observability@1.0.4-RC1?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-observability",
+      "version" : "1.0.4-RC1",
+      "description" : "CortexJ - AI runtime orchestration and model portability platform for the JVM",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-observability@1.0.4-RC1?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-observability"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///private/tmp/CortexJ-main-fix.tuTsG6Gx/candidate"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-observability"
+        }
+      ]
+    },
+    "properties" : [
+      {
+        "name" : "maven.goal",
+        "value" : "makeBom"
+      },
+      {
+        "name" : "maven.scopes",
+        "value" : "compile,provided,runtime,system"
+      }
+    ]
+  },
+  "components" : [
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-api@1.0.4-RC1?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-api",
+      "version" : "1.0.4-RC1",
+      "description" : "Shared public API, Java 8 baseline. No framework or runtime engine dependencies (AP-001, AP-002).",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "919b23a34e99f115c020ddabd0a072d3"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "853f95b03ec94c0875cc6282ba6341a06beeb63d"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "8e46e5840ec566189cca2914b0d9cbc8ec806a82faeea4ead7d392b97d3c7113"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "633ff9e042da3d94f2b4eaffb925566508d93fc899445191e09a7eac63b6842c7911c79ce19b5cee5fdd503a90ac090734625f00814132cf2a419e4397710283"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "b7a90287b2bc7879354e6011eeb516db271e842356dd72cb557c839d2dd482b71fdaa431792a4d45b4ce8bec6f4fc877"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "825a32147ce790a1800fb793086b1b1adfdd9b2a97f9cfa66fa55e0dda40a03ef32a5156dad4ff1de5349f8fce56bbca"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "ee6112365921c045d82e9422eeed6790269cfacf39c5377233ed845c0d15e08d"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "263b123495f87e905d38f992e8c0eb3583a1e5b13bbb061267785dfa6c187920626829683c711f783397b318022281def17bcade19e4d17734dfcd45a485a7c0"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-api@1.0.4-RC1?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-api"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///private/tmp/CortexJ-main-fix.tuTsG6Gx/candidate"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/cortexj-api"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.opentelemetry/opentelemetry-api@1.68.0?type=jar",
+      "group" : "io.opentelemetry",
+      "name" : "opentelemetry-api",
+      "version" : "1.68.0",
+      "description" : "OpenTelemetry API",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "ddd9cf7d8ed351871ef0c6ec31b5ceeb"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "04630cfcddffdb3c1521320005da4d089a170747"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "921398d19e2723a356a4e86442daa8e7cb3d8edd84e97e44f5e34807e9b46c2a"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "9df0645ba2c2a45da39999b897da709a78e46e3ac334cc43e9b1097c68d53f2f212683e967c37cd580725917ff69e9163e7c8cee913d0ed705fd59fd030f0649"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "df194e59f8e764e2a07344c3daad2124caca957e2f14d44f6e891dfc10ea2c6c66876509cad663b0a6196d3a5b891939"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "a0f2ae5e3e1ea2cf9ba018112e093b235674cab21ea055f2a72e29ad5da177c97a5cf9a486d4ec75f9b13a07e6bd78f9"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "aae0df92b58f21176d35e434f9350aca6f3c4ed16da8ae8f82fb7b42587e8972"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "b135d966125634f845612b3856ddd47610d406819047347408cc6d19e68f7628697c304b6f34fc627d40ba96bf3d3f2ed573998b888d7e3a2c6877b6addd7849"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.opentelemetry/opentelemetry-api@1.68.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/open-telemetry/opentelemetry-java"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.opentelemetry/opentelemetry-context@1.68.0?type=jar",
+      "group" : "io.opentelemetry",
+      "name" : "opentelemetry-context",
+      "version" : "1.68.0",
+      "description" : "OpenTelemetry Context (Incubator)",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "9d4a9c4cfd0f9c65f7009be5b3387831"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "108c5053b685890ea3a672d704f24e248f948b21"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "9ca2a322fbe6736c610086e2fecec8d292daca6fd755bd5670f751bb373c2b70"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "bca13d5bf0d4e6e64cbba262942f7b8dc3f79addddcf4945be6aa423e6796333e9ca05985284bb741ea0786cad0ae0049cf2ccbb989036a6a49ea9e1e4609a28"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "36cbf682170427d1c6c96f998435819d57800f212b7a3c22e15601308e0d65422d16b54672b5e6a54394d4015404ff3c"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "5b01871dc13d441f520878333bb164a850975c989a30cb3ca6f3a4ab4c3541078945809a28047e044c3d08be3c53407e"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "a0adf89449e9cdd14e0eee165bda9e0f029b3c832f4fface7681a69a84ed6752"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "6ba4e4a6facf1f47f2b2575ccfd0ea1ba263660ddb4cbfcc1deab836fd452caec22fba1e384638b8d5f8f59c640f956aa9f0eb153651790d0c4a86ecab5728cc"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.opentelemetry/opentelemetry-context@1.68.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/open-telemetry/opentelemetry-java"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.opentelemetry/opentelemetry-common@1.68.0?type=jar",
+      "group" : "io.opentelemetry",
+      "name" : "opentelemetry-common",
+      "version" : "1.68.0",
+      "description" : "OpenTelemetry API Common",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "61a0969b7ddfbe2b4527f01b9ed102cf"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "9d7b1f57f5a590f8eb412606c8bddf084ccae79d"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "c69addeb5de9c96c4ca036ed6935f21c12949032d2798698d76c5931f2b4bc2a"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "e8856fbf78d985a353a8e2915dca127fd6354a51dea501c2bf26a06609c033af9749eafb3f4425f3f014f94013a5513207adfc7a4c97b5b6c1093575faf48fdb"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "d3b1977ac8c01fd11a2186d32ad703396d595e592f5ca47696b6b5d10031d348d10db01d7307c82f73020f597d70fb37"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "f80d1fbbd97e0048ca29c9e5a01d38cdd7eeb3eb639078b3cefcbf264e7664257a43ca8cabfcbce6c7f3129d924d6430"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "9970a414111fc2796c43ef2939413c772ee120be97da7b0e43500a74b1f272ba"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "6e7d73033ae850535c08ad08321e78fb3510282ccc67ed8f8e0cfabd36b20ed6aa2c33ee81a4bc314be58543c389e8803a9bacc280ebe06983b1f67567da8285"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.opentelemetry/opentelemetry-common@1.68.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/open-telemetry/opentelemetry-java"
+        }
+      ]
+    }
+  ],
+  "dependencies" : [
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-observability@1.0.4-RC1?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-api@1.0.4-RC1?type=jar",
+        "pkg:maven/io.opentelemetry/opentelemetry-api@1.68.0?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-api@1.0.4-RC1?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/io.opentelemetry/opentelemetry-api@1.68.0?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.opentelemetry/opentelemetry-context@1.68.0?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.opentelemetry/opentelemetry-context@1.68.0?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.opentelemetry/opentelemetry-common@1.68.0?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.opentelemetry/opentelemetry-common@1.68.0?type=jar",
+      "dependsOn" : [ ]
+    }
+  ]
+}

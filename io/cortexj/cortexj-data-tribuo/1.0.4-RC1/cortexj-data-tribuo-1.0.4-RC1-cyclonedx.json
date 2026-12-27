@@ -1,0 +1,1028 @@
+{
+  "bomFormat" : "CycloneDX",
+  "specVersion" : "1.5",
+  "serialNumber" : "urn:uuid:87fcb3fd-b0fc-3919-b1e1-ba452948f25e",
+  "version" : 1,
+  "metadata" : {
+    "timestamp" : "2026-12-27T03:54:49Z",
+    "lifecycles" : [
+      {
+        "phase" : "build"
+      }
+    ],
+    "tools" : {
+      "components" : [
+        {
+          "type" : "library",
+          "author" : "OWASP Foundation",
+          "group" : "org.cyclonedx",
+          "name" : "cyclonedx-maven-plugin",
+          "version" : "2.9.1",
+          "description" : "CycloneDX Maven plugin",
+          "hashes" : [
+            {
+              "alg" : "MD5",
+              "content" : "9c7a565cf28cce58557d0c621c5ea4b1"
+            },
+            {
+              "alg" : "SHA-1",
+              "content" : "be882d5a22050bfa9d19090b1420c188617d0e1c"
+            },
+            {
+              "alg" : "SHA-256",
+              "content" : "698e0f37184a5b28c245c4065fd036dfce253b52f82fbb7113d81d36326cc249"
+            },
+            {
+              "alg" : "SHA-512",
+              "content" : "c0f0b11026858166f872a2eb54719492e5cecaa0bc9cd6b30b3ecb4a174eed220f4a1b5829d18d6734128e778d3cb3db7ffed177c92866133129cb29081814a0"
+            },
+            {
+              "alg" : "SHA-384",
+              "content" : "d80964707dfe5caca8c70521d5066f57589304c0a657e6fbc7c0614ea0fc7b3b3dbe7778361eee0f54ba111e9cb0ffcb"
+            },
+            {
+              "alg" : "SHA3-384",
+              "content" : "80bc3a275d9514bc457461ff52a72add8c7ecbbc01d8912efce57139016c544ee776981851be0a58fa977ab4221f703f"
+            },
+            {
+              "alg" : "SHA3-256",
+              "content" : "142317d6f245390f4fd2d0c100b16281b8dfc5c0c2cff86943bdcc97039cb699"
+            },
+            {
+              "alg" : "SHA3-512",
+              "content" : "af0fb9137c90b65d1a07f72e4d51ae509956cdb8800f35c961b037cdda1fe4a14ce3b496cef71ba85f1621affcfe29cd42704ae4191ff0b090a9602087c8997b"
+            }
+          ]
+        }
+      ]
+    },
+    "component" : {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-data-tribuo@1.0.4-RC1?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-data-tribuo",
+      "version" : "1.0.4-RC1",
+      "description" : "Tribuo adapter over the Data API (ADR-019): read a Tribuo data source as a CortexJ frame. The library never leaks into data-api signatures.",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-data-tribuo@1.0.4-RC1?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-tribuo"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///private/tmp/CortexJ-main-fix.tuTsG6Gx/candidate"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-tribuo"
+        }
+      ]
+    },
+    "properties" : [
+      {
+        "name" : "maven.goal",
+        "value" : "makeBom"
+      },
+      {
+        "name" : "maven.scopes",
+        "value" : "compile,provided,runtime,system"
+      }
+    ]
+  },
+  "components" : [
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.cortexj/cortexj-data-api@1.0.4-RC1?type=jar",
+      "group" : "io.cortexj",
+      "name" : "cortexj-data-api",
+      "version" : "1.0.4-RC1",
+      "description" : "Thin tabular contracts: Schema/Column/Frame/Dataset/Split/Fingerprint (ADR-019). Java 17, no IO dependencies.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "390298ecf58d66c40ffdba3d72424c21"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "c15f80e4d9fd227568cfe1799a37f826d8a2ddc3"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "73950d6485751594af9fcc30ed61c1396fc334b38cc862d075e01af635f426eb"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "aaad2accc813f92de46c3a282ab050a4f51d58d08fa243f57b335b7cd194ee9aa2d60aa6fdd629b83fd65a0a0d173c1159854a785bee904c89256a641314003f"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "9e1190cedcef993a51cda83ceeeb3566b0b5febf98c17b5ee4970331963f2475db8c33a65a8297c3a8b2e2a2bc16f436"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "18877fe79060359fd2f63dd3dfa106fb31384c84e5b9d34fc939d5e958fafc2f8293edd8287effdae6c8d1302397362a"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "8290d04b4a56f26b68fd6beda4e62d1f8e42bb4ed7539bb1da7263e161938a1d"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "f84aac97a9ab9bdfbf3d00c6b2d7d8b2aae146e806b6de3be1e84cb6946a2b4b91bbd2519df9ecf3cf6b62904d9af1b987f2a0a84f3dc92c7aa051474574ab2b"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.cortexj/cortexj-data-api@1.0.4-RC1?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-api"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "file:///private/tmp/CortexJ-main-fix.tuTsG6Gx/candidate"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/okostiukevych/CortexJ/data/cortexj-data-api"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.tribuo/tribuo-core@4.3.2?type=jar",
+      "group" : "org.tribuo",
+      "name" : "tribuo-core",
+      "version" : "4.3.2",
+      "description" : "A Machine Learning library for Java.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "6ef02f05ee541f1e2585b780d61ac8f7"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "462218249533fd6a4659fc96619d7d1efa302842"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "f8ef43aa36f37aca4c346cd1e62e29e49e9c13860b4e56c9cd05e2a35fd85f34"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "d2d6ee9e705d85731f21e43c28687c511252ba342c2dcf4b023f4fa9f02c73000a9025598da2c532f6e1a2a45ecdaf78e1c7183c46c10b03a81f38115f5f8791"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "b55b5e6986c4b8a7522557d75657e50003cd107bf93d6469af907430cad3d1f6cdd505cf8d2d5d93571b65f79c992e47"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "d9ebc64a8ae35156be4e0848971d7ca39a502577c18dd756f2273103c14f056e7f35324e7ad2cf0ab6466b1996d59c26"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "cdbcf2519116095c46920798e18bce8b016ce2d989ed3c75d0847fa01428b5f4"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "2065148ca5177eacbac8f3377f2d57171f4d63692f273cc81ab293215db8c01a2f0aa9589dc3b6957d508546fc54890665f91f36a26b6ce9b80a6ba176c20e07"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.tribuo/tribuo-core@4.3.2?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://www.tribuo.org/tribuo-core"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/oracle/tribuo/tree/main/tribuo-core"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.oracle.labs.olcut/olcut-core@5.3.1?type=jar",
+      "group" : "com.oracle.labs.olcut",
+      "name" : "olcut-core",
+      "version" : "5.3.1",
+      "description" : "The Oracle Labs Configuration and Utility Toolkit.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "cc545882e74f9d0e4a94521343694003"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "63b05ef0b189729c99ef782020e5d88d1f0d1e0f"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "40ad9bed027d6558776893c2a059134ee7f744d38cdea678f5931241764ebf87"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "058e33fb587708095aaff9136d24c7ff5d744215d92e8a254a24c351c9ff7045d13802d8643df2c9240988a289b81affa992002d9c059ff1b31f42553af967e0"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "59654a3cf68ab5883a05d2dc87f5ad30488b6a8a703b1bf0497bd97dc7c3504f2652cad3a698f2fb01b54b15f9c056b3"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "9f6ba8c649a179c5bbb5bbf0ee47082215bfdecf764899a1022fd7ac7adf9a87b0a74fe27c0f99cd325ee4180570b373"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "2372f6e8c159ed4ec191b30a0e737a7c6705d5db9935b8f4c1d4b80dc81737ec"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "84d265e77cf017f641ff007c03149bf40ef0faa459f2fdb6c00ab6cd246cb82c4cc4497f96e1b4e29159d05bd4edc22e57d1f2a96ee36a8f84ce9a3691ddaae0"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-2-Clause"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.oracle.labs.olcut/olcut-core@5.3.1?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/oracle/olcut/olcut-core"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/oracle/olcut/olcut-core"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jline/jline-terminal@3.30.14?type=jar",
+      "group" : "org.jline",
+      "name" : "jline-terminal",
+      "version" : "3.30.14",
+      "description" : "JLine",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "faab991fcc56bcec2b11b0c45983d8a8"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "a58bf4fee60c3a3f67d1ea90bb0f8ed10771dafe"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "bd4bd533b8115827079b0c276c01d299300c3e25d7001df65d22f6e450cfa6e0"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "9298c5084cdef1c7449215ecdc26152712dcf327a584f83fed5bfdcef8e7753f059803f3ea59560584e38a4531370549c0058ac40af0d8dae3ecc0c6f0c4d6d9"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "a5b8c89dbf94551b9bd1445fd1557c950ac3a823dbab6548c2076e1eace3daf7b57a074bfbe4ab90111de5a0c3ca8cd1"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "2952d281c998de519b6f14b17dac51cb69fed592114f804b2a0acb63a070ed89e65ef2f77665d123a299870dc36cc74f"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "cbcee598623db5b6ca2f399ab31d16e7fc2f1b8c285b31b2db2ded2664905bf1"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "7c0cea8487f7e3b00fea78374f1393f6d6350b671e002ad2e22c9e6f05f2963ae621ee10041e75d8a438812524dc6d98250f506c1f995e08e554fcf7584f60bf"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jline/jline-terminal@3.30.14?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/jline/jline3/jline-terminal"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://repo.maven.apache.org/maven2"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/jline/jline3"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jline/jline-native@3.30.14?type=jar",
+      "group" : "org.jline",
+      "name" : "jline-native",
+      "version" : "3.30.14",
+      "description" : "JLine",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "8c9042257a71046b093cf6505a681ec8"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "e04a1dafd246d35b84ded978529e7294670b2f70"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "3c304d79f3b6bcb8c626b6b1fec280d2c2b711c9db285342710353e97afdbe08"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "5f8ea715f32d43ad46f986f6b011e21a86c1e2dcb7883aff71b3c8b552835702b3ed98514a7d1435d05471561f77bd3e11ed927d68b02f1547d635406d8ff90b"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "c4c95de1de4785fa52d69653c03e32f47090344c0dd9f224ef35eac7e8a8db714244eeb992d05d0194ed5fc37f93c47f"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "5a9ee82ac3e6a1e482043c2a947a2a734330ba21c2613904dd1c2f88c1a98c844bdcae9ac3d81c4093422062bcb3d11e"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "6200697210f10498faf40e77051e79dbdee866bb4a4874edc27539d90cfbb3d2"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "318eddd442285449b20169317f492dc65860cb1e030390374fa0a9078c72b04d94f6bf4c150bab77de61816e10428402f49b02443c767a70661333d82cdf0ed7"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jline/jline-native@3.30.14?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/jline/jline3/jline-native"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://repo.maven.apache.org/maven2"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/jline/jline3"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jline/jline-reader@3.30.14?type=jar",
+      "group" : "org.jline",
+      "name" : "jline-reader",
+      "version" : "3.30.14",
+      "description" : "JLine",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "2fb4e198e883fbec7e777477327b2f93"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "53891a6182121dbccef0c70b130b382ef0372e7c"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "1ca921355b46259238ef67bb9922033986c41de1d9abfb9cbf6f84be69fadb06"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "3e36db76a99eb2904f58292431fc0dde41f2dd9c5d9ec850c26fc742d5876d5b65850ab529b79651edc524b8af00fef3cfd61a9e9f329e6b8bf1bafec51d8c0b"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "de0ea70f0f0e04655d5b366609ef78011dd8380321da5166ed62a2a6d47f61cc73ee70d674635b8104b69ebc9e64f3fb"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "d69d26d73b5506a0b71c2ec3a3135ee6723525005cc9fae2844ace5dd6b8340ee630203d74e682cf667d2c148c37b65b"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "10f79ae39a327076ccffc9dedc66dea5605c281462212239b42312542083e59f"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "a620d3b82c5369d4a01b952acde88ed3fc3efe670c15faa70c4684ed5570fd478087a7d9b468c7013305b477fb22911b496a93258478646c4439a5ed6a1a4b05"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jline/jline-reader@3.30.14?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/jline/jline3/jline-reader"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://repo.maven.apache.org/maven2"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/jline/jline3"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jline/jline-builtins@3.30.14?type=jar",
+      "group" : "org.jline",
+      "name" : "jline-builtins",
+      "version" : "3.30.14",
+      "description" : "JLine",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "be4c33bcb236036dad5fa6800c36f92a"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "de056ab411a58e4938846ca7d8634af717043722"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "6b3e66e72da16434ada4ae15bc608e99554f16b530183d30846772d949865ae5"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "dae4d833e8a990e470c949d4e8884e2bad67d8cd8f5fab9cd1c5105fdc0a3df9829aaba085c1a32f38cb4278f148ef786280da2e9bd601fbfa436fae0795d689"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "64f45593f9382f3a428d549a12c29fb37014a2098b6609f75d02cf0491967aaf81121faaef6ecec7b9f4579074714562"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "d5a8f7dc0fe9b7cf1482735fe44b3f4078bacfa660ab739bc1d980520a3242e02b89a76ba483f29cb83893a5980c2597"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "85135f4f5933f3c89bade36e16f3fc7879151c58ecc9c24f0af8e950a70bc15e"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "054ab30dfa13b70ca2e44c421a67b27c61543e770e9c1da157761061076915ab8ee6b39d822085aa8faa8aee13757cc6feae5787c9d1af249e62d0d9ccc83c67"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jline/jline-builtins@3.30.14?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/jline/jline3/jline-builtins"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://repo.maven.apache.org/maven2"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/jline/jline3"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jline/jline-style@3.30.14?type=jar",
+      "group" : "org.jline",
+      "name" : "jline-style",
+      "version" : "3.30.14",
+      "description" : "JLine",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "9bfe04fae20cffc7bfdf72fb5e43707c"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "2b07b29833b8ad994cd973b638107ed880ca9be2"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "eed2ec67ba2b4b9b85ae16d8a45819d021093ad719522ad0e4808147b0f0c196"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "02c907c4a1b6a1b121d120b93ebc6c1617b7944a68831b21d59fc6be814a435b642db2f0e88c22ec1434c7e436258a8e034d82ce9f311243fa76fe82fff8bf6c"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "f1853b97b705550e006ab410eab177d88bdd9d6188803e79a232f2f1d756557503d68cab49f5da74eea62d86c0177ace"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "20767b7be547fb8ab4af6623efd47541e3fe8a16c2146f40fb8bd27fa9018ab0aaf513049c2cf09ed64a4549522b2da9"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "ebbc46dbd63875fdd04d68a33331b93137e44aca1d3869facdab44c3079774a0"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "b2cb5383942d407e8e6477b7cee273b2109fee0b27d738f2a4db12393fe2ad964e3e9fe57e24d8c8174c1e2f7f62283904763247b82d4c621d9ca24cd2830668"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jline/jline-style@3.30.14?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/jline/jline3/jline-style"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://repo.maven.apache.org/maven2"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/jline/jline3"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jline/jline-terminal-jansi@3.30.14?type=jar",
+      "group" : "org.jline",
+      "name" : "jline-terminal-jansi",
+      "version" : "3.30.14",
+      "description" : "JLine",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "30b9ec3df5ae2c7887de70837279f2a4"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "987c6c1ec68d42feb78afdad0014e67cfe5ff652"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "97589cb007ac13ca34da58dfa0c13b7ed0de99343e9859bd4bd0bcb9bdda9a6c"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "e3a9daaab7414ae05d353993fec334ba549fe16d08f20e49fa1887a419018e6cc1f87f1dfe89526b80d64c07961efd2903be82ee5552c540cfd0d47a3571398f"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "724417adc459186313dee2616627db8ee6ea94f941731aa58edc0e5c1f27358d663a0e101b86f3fd5baf9c290e7660ca"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "3258fb1080649c9a3a5183aeefbc79b3c192fd0c9334e156c60747300073a7c601539d73c891ff3b52f97754fe6c716e"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "5834f7360b5838446e761342a9b7fe017a80c65cf3e077c2922067a55b00ebf2"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "9f0188009fa62be0c98bb38ce80eee9f9b5ad330b6e6996431e49d9bba369c6a1f94db5ed051053594dc8df9afdad6dbdc97ed2ebb998acaf5d775968c9c12be"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jline/jline-terminal-jansi@3.30.14?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/jline/jline3/jline-terminal-jansi"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://repo.maven.apache.org/maven2"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/jline/jline3"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.fusesource.jansi/jansi@2.4.3?type=jar",
+      "publisher" : "FuseSource, Corp.",
+      "group" : "org.fusesource.jansi",
+      "name" : "jansi",
+      "version" : "2.4.3",
+      "description" : "Jansi is a java library for generating and interpreting ANSI escape sequences.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "332d56754e427d119dc3ebcda6c5807e"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "c8dc6e80d4ff74b0ece025cf7efa583c49cecf70"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "ec168cf31c4c3849348dfff7a04e90170615f7784f1255ee6747b98a854c04c5"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "4f4f1f39de3226a8f6ca177ebc09b3d2c58c1d73b8ddbabcec79db902f7ac1ddca69cea153bf313c3aae09e2067f7647288000c3610679dffe4eaf974b4189a9"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "5d87954c10410f9da5e58152236615dd188ef29d4f63d711881096a15adb5c65eb763c5eda8481edac498a906dcfbf0b"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "0e812abdb691f4a6bc87043e0ae8dd734036fa2b7de8fd99058ac7e84e411350c2153fc922382e986aff10aa1193b73c"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "50bd29c94a45769668ec0386b04e0e084edf5d571625c464f7cab050f9afe730"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "13ddaa9dcff1db5fbb0b3bc877424f74abbebd196ae451c45888de0d225679014d7e7fedbda6e4bc0fce07f66ae6eded6fcfa5c062eb13ae60040575ef10c828"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.fusesource.jansi/jansi@2.4.3?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "http://fusesource.github.io/jansi"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://central.sonatype.com"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/fusesource/jansi/issues"
+        },
+        {
+          "type" : "mailing-list",
+          "url" : "http://groups.google.com/group/jansi"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/fusesource/jansi"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.tribuo/tribuo-util-onnx@4.3.2?type=jar",
+      "group" : "org.tribuo",
+      "name" : "tribuo-util-onnx",
+      "version" : "4.3.2",
+      "description" : "A Machine Learning library for Java.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "eeb3861dbd42183140758b07f505f682"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "5e33e445e5ca5a8e36ecca1f414e405c33987ee7"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "86093d6da1cb4e18b720ec345c076e6ef5d9a52ad1208536c84eb0e70f07c14f"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "dade1e5ffd0f19c5fa41c400061c38a3f4da249045b3aef244efb9ce5ac8e20d212754fc99efb213210f692a30d5125a95cad522a17f68ce981348feef74b415"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "345852b82ca16e2bc92acd2f5920026326a998cf8d8d3fb893b320bc1ca413c06201a0d7a8bcd7ecbc79d6b65d3983e7"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "b7187a021ebcd07eb6ff04feb063d77ed4fd5929ca400f9ab0ef2b3a09537314d63646936ff470db2dfdca863eb0b3ed"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "1e8eb75b009963bc242d397f76c550022f1b314c697e93f8fa847c4054469758"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "12aea205ab3beb8234bae7a5780bbf1cec67362e77f0cfd457f0206ae9beeac5b21f67fb92f3fcfb202dfb9f2a856833421bdf75030a587b873802ac7e7273bd"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.tribuo/tribuo-util-onnx@4.3.2?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://www.tribuo.org/tribuo-util/tribuo-util-onnx"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/oracle/tribuo/tree/main/tribuo-util/tribuo-util-onnx"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.oracle.labs.olcut/olcut-config-protobuf@5.3.1?type=jar",
+      "group" : "com.oracle.labs.olcut",
+      "name" : "olcut-config-protobuf",
+      "version" : "5.3.1",
+      "description" : "The Oracle Labs Configuration and Utility Toolkit.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "2abaf5df80afcea66f9da9da8084bbd2"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "95a7407e5ba0b4bb5e7e7fe4c593c510fe3c8bf6"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "14818cc3a94ae7521414d4845666ab821044278eec199b9c8f08b7118b745af5"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "cb6173b3434173b535f23423fd179a70451e4ffc5a5e995c47a1067e4b284e49fbd300dab62e5173c947b6a26c0cc2691e3252054d6a849e149ff51878e97015"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "27b4e8ba6a0e409e05a59a4643610cb0716f70833905e10c92654fe4aec08a327249d35fb7a5d5f9a8850da13afc0f7b"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "4307753c58a71aea6f19d1518a2b1bd72bbbad7d4126f6d882ac1d835c5b8254bcf6752bfcdf24a7f1bd957dc483e06a"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "04cecbf64c003de1015d58d86ee7965bd773269882a90543b0241479b136692a"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "bcbaf839cd74db3ad016fc98d0c4c42e7c22af6211cfb7586433364ab7714fe108f4a48cc613e5dc3ae0d97dd61c2b1724069abd715c3e56092c1db33874687e"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-2-Clause"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.oracle.labs.olcut/olcut-config-protobuf@5.3.1?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/oracle/olcut/olcut-config-protobuf"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/oracle/olcut/olcut-config-protobuf"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.google.protobuf/protobuf-java@3.25.6?type=jar",
+      "group" : "com.google.protobuf",
+      "name" : "protobuf-java",
+      "version" : "3.25.6",
+      "description" : "Core Protocol Buffers library. Protocol Buffers are a way of encoding structured data in an efficient yet extensible format.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "8deb2ece322807e85581a958310d16a4"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "ad9a225cd612320937d5138d425c7aacaf49f2ca"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "54943917af39f58303cab7d05f6cdf60d937c8304f49560b596bc1491ec83e8b"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "0f26dadfc2537759ef3b4660268cf7b391e3ae024ecb94ac928551ce6a945b68d10fc2ab22f10bce55ed0640f1244d7a8a0c904c40c43b3903cebb3674cc2a72"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "a8fe871144b403e4b367e5404a870e0555bcd92698f896e0fbee7ed5e0a5500e20817cc5a3fcdb3928c3f9488d9b1579"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "8518f6563f8b010ae1c442dae9ee0d2e8b5f83c06aaf8c5feb702672e9236cba84ea334b171922fa3f4099e3778089fe"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "89df01569e3bf51000b69c19a714c16531b1ead5705618bed9112f52136889e2"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "1634685782b0275c59a407c94cd7fa55eaff1bb93a1f2bc0fe2efa69fc34fba045f14c13a246287ecf4e83c136d3b323bd87166ba3b114ec5a76110f1f3ade7e"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-3-Clause",
+            "url" : "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.google.protobuf/protobuf-java@3.25.6?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://developers.google.com/protocol-buffers/protobuf-java/"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/protocolbuffers/protobuf/protobuf-java"
+        }
+      ]
+    }
+  ],
+  "dependencies" : [
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-data-tribuo@1.0.4-RC1?type=jar",
+      "dependsOn" : [
+        "pkg:maven/io.cortexj/cortexj-data-api@1.0.4-RC1?type=jar",
+        "pkg:maven/org.tribuo/tribuo-core@4.3.2?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/io.cortexj/cortexj-data-api@1.0.4-RC1?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.tribuo/tribuo-core@4.3.2?type=jar",
+      "dependsOn" : [
+        "pkg:maven/com.oracle.labs.olcut/olcut-core@5.3.1?type=jar",
+        "pkg:maven/org.tribuo/tribuo-util-onnx@4.3.2?type=jar",
+        "pkg:maven/com.oracle.labs.olcut/olcut-config-protobuf@5.3.1?type=jar",
+        "pkg:maven/com.google.protobuf/protobuf-java@3.25.6?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/com.oracle.labs.olcut/olcut-core@5.3.1?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jline/jline-terminal@3.30.14?type=jar",
+        "pkg:maven/org.jline/jline-reader@3.30.14?type=jar",
+        "pkg:maven/org.jline/jline-builtins@3.30.14?type=jar",
+        "pkg:maven/org.jline/jline-terminal-jansi@3.30.14?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.jline/jline-terminal@3.30.14?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jline/jline-native@3.30.14?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.jline/jline-native@3.30.14?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.jline/jline-reader@3.30.14?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jline/jline-terminal@3.30.14?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.jline/jline-builtins@3.30.14?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jline/jline-reader@3.30.14?type=jar",
+        "pkg:maven/org.jline/jline-style@3.30.14?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.jline/jline-style@3.30.14?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jline/jline-terminal@3.30.14?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.jline/jline-terminal-jansi@3.30.14?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.fusesource.jansi/jansi@2.4.3?type=jar",
+        "pkg:maven/org.jline/jline-terminal@3.30.14?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.fusesource.jansi/jansi@2.4.3?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.tribuo/tribuo-util-onnx@4.3.2?type=jar",
+      "dependsOn" : [
+        "pkg:maven/com.google.protobuf/protobuf-java@3.25.6?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/com.google.protobuf/protobuf-java@3.25.6?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/com.oracle.labs.olcut/olcut-config-protobuf@5.3.1?type=jar",
+      "dependsOn" : [
+        "pkg:maven/com.oracle.labs.olcut/olcut-core@5.3.1?type=jar"
+      ]
+    }
+  ]
+}
