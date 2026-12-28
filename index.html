@@ -56,6 +56,15 @@
 &lt;/dependency&gt;</code></pre>
   </div>
 
+  <h2>Train and PEFT 1.0.4</h2>
+  <p>Use <code>io.cortexj:cortexj-train-api:1.0.4</code> and <code>cortexj-train-peft</code>
+     for CPU F32 LoRA and checkpoint recovery on JDK 17+. See the
+     <a href="https://github.com/okostiukevych/CortexJ/blob/main/train/README.md">training guide</a>
+     for native DJL requirements and the Remote projection worker.
+     The <a href="io/cortexj/cortexj-bom/1.0.4-RC3/cortexj-bom-1.0.4-RC3.pom">1.0.4-RC3 BOM</a>
+     selects Train and Tensor 1.0.4 and retains the other tracks at 1.0.4-RC1.
+     <a href="https://github.com/okostiukevych/CortexJ/releases/tag/train-1.0.4">Release notes</a></p>
+
   <h2>Tensor and Autograd 1.0.4</h2>
   <p>Use <code>io.cortexj:cortexj-autograd:1.0.4</code> for the stable CPU path on JDK 21+.
      Vector requires <code>--add-modules jdk.incubator.vector</code>.
