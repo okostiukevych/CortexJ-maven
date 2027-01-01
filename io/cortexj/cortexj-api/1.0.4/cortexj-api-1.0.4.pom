@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>io.cortexj</groupId>
+    <artifactId>cortexj-parent</artifactId>
+    <version>1.0.4</version>
+  </parent>
+
+  <artifactId>cortexj-api</artifactId>
+  <version>1.0.4</version>
+  <name>CortexJ API</name>
+  <description>Shared public API, Java 8 baseline. No framework or runtime engine dependencies (AP-001, AP-002).</description>
+  <properties>
+    <cortexj.compat.module.skip>${cortexj.compat.skip}</cortexj.compat.module.skip>
+  </properties>
+  <build>
+    <resources>
+      <resource>
+        <directory>src/main/resources</directory>
+        <filtering>true</filtering>
+      </resource>
+    </resources>
+  </build>
+</project>
